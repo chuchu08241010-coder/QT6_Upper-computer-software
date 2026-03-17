@@ -1,0 +1,834 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE QtCreatorProject>
+<!-- Written by QtCreator 13.0.0, 2024-06-01T21:01:22. -->
+<qtcreator>
+ <data>
+  <variable>EnvironmentId</variable>
+  <value type="QByteArray">{c30ab055-9a71-4588-bf17-820a77ab0dcb}</value>
+ </data>
+ <data>
+  <variable>ProjectExplorer.Project.ActiveTarget</variable>
+  <value type="qlonglong">0</value>
+ </data>
+ <data>
+  <variable>ProjectExplorer.Project.EditorSettings</variable>
+  <valuemap type="QVariantMap">
+   <value type="bool" key="EditorConfiguration.AutoIndent">true</value>
+   <value type="bool" key="EditorConfiguration.AutoSpacesForTabs">false</value>
+   <value type="bool" key="EditorConfiguration.CamelCaseNavigation">true</value>
+   <valuemap type="QVariantMap" key="EditorConfiguration.CodeStyle.0">
+    <value type="QString" key="language">Cpp</value>
+    <valuemap type="QVariantMap" key="value">
+     <value type="QByteArray" key="CurrentPreferences">CppGlobal</value>
+    </valuemap>
+   </valuemap>
+   <valuemap type="QVariantMap" key="EditorConfiguration.CodeStyle.1">
+    <value type="QString" key="language">QmlJS</value>
+    <valuemap type="QVariantMap" key="value">
+     <value type="QByteArray" key="CurrentPreferences">QmlJSGlobal</value>
+    </valuemap>
+   </valuemap>
+   <value type="qlonglong" key="EditorConfiguration.CodeStyle.Count">2</value>
+   <value type="QByteArray" key="EditorConfiguration.Codec">UTF-8</value>
+   <value type="bool" key="EditorConfiguration.ConstrainTooltips">false</value>
+   <value type="int" key="EditorConfiguration.IndentSize">4</value>
+   <value type="bool" key="EditorConfiguration.KeyboardTooltips">false</value>
+   <value type="int" key="EditorConfiguration.MarginColumn">80</value>
+   <value type="bool" key="EditorConfiguration.MouseHiding">true</value>
+   <value type="bool" key="EditorConfiguration.MouseNavigation">true</value>
+   <value type="int" key="EditorConfiguration.PaddingMode">1</value>
+   <value type="int" key="EditorConfiguration.PreferAfterWhitespaceComments">0</value>
+   <value type="bool" key="EditorConfiguration.PreferSingleLineComments">false</value>
+   <value type="bool" key="EditorConfiguration.ScrollWheelZooming">true</value>
+   <value type="bool" key="EditorConfiguration.ShowMargin">false</value>
+   <value type="int" key="EditorConfiguration.SmartBackspaceBehavior">2</value>
+   <value type="bool" key="EditorConfiguration.SmartSelectionChanging">true</value>
+   <value type="bool" key="EditorConfiguration.SpacesForTabs">true</value>
+   <value type="int" key="EditorConfiguration.TabKeyBehavior">0</value>
+   <value type="int" key="EditorConfiguration.TabSize">8</value>
+   <value type="bool" key="EditorConfiguration.UseGlobal">true</value>
+   <value type="bool" key="EditorConfiguration.UseIndenter">false</value>
+   <value type="int" key="EditorConfiguration.Utf8BomBehavior">1</value>
+   <value type="bool" key="EditorConfiguration.addFinalNewLine">true</value>
+   <value type="bool" key="EditorConfiguration.cleanIndentation">true</value>
+   <value type="bool" key="EditorConfiguration.cleanWhitespace">true</value>
+   <value type="QString" key="EditorConfiguration.ignoreFileTypes">*.md, *.MD, Makefile</value>
+   <value type="bool" key="EditorConfiguration.inEntireDocument">false</value>
+   <value type="bool" key="EditorConfiguration.skipTrailingWhitespace">true</value>
+   <value type="bool" key="EditorConfiguration.tintMarginArea">true</value>
+  </valuemap>
+ </data>
+ <data>
+  <variable>ProjectExplorer.Project.PluginSettings</variable>
+  <valuemap type="QVariantMap">
+   <valuemap type="QVariantMap" key="AutoTest.ActiveFrameworks">
+    <value type="bool" key="AutoTest.Framework.Boost">true</value>
+    <value type="bool" key="AutoTest.Framework.CTest">false</value>
+    <value type="bool" key="AutoTest.Framework.Catch">true</value>
+    <value type="bool" key="AutoTest.Framework.GTest">true</value>
+    <value type="bool" key="AutoTest.Framework.QtQuickTest">true</value>
+    <value type="bool" key="AutoTest.Framework.QtTest">true</value>
+   </valuemap>
+   <valuemap type="QVariantMap" key="AutoTest.CheckStates"/>
+   <value type="int" key="AutoTest.RunAfterBuild">0</value>
+   <value type="bool" key="AutoTest.UseGlobal">true</value>
+   <valuemap type="QVariantMap" key="ClangTools">
+    <value type="bool" key="ClangTools.AnalyzeOpenFiles">true</value>
+    <value type="bool" key="ClangTools.BuildBeforeAnalysis">true</value>
+    <value type="QString" key="ClangTools.DiagnosticConfig">Builtin.DefaultTidyAndClazy</value>
+    <value type="int" key="ClangTools.ParallelJobs">8</value>
+    <value type="bool" key="ClangTools.PreferConfigFile">true</value>
+    <valuelist type="QVariantList" key="ClangTools.SelectedDirs"/>
+    <valuelist type="QVariantList" key="ClangTools.SelectedFiles"/>
+    <valuelist type="QVariantList" key="ClangTools.SuppressedDiagnostics"/>
+    <value type="bool" key="ClangTools.UseGlobalSettings">true</value>
+   </valuemap>
+   <valuemap type="QVariantMap" key="ClangdSettings">
+    <value type="bool" key="blockIndexing">false</value>
+    <value type="bool" key="useGlobalSettings">true</value>
+   </valuemap>
+  </valuemap>
+ </data>
+ <data>
+  <variable>ProjectExplorer.Project.Target.0</variable>
+  <valuemap type="QVariantMap">
+   <value type="QString" key="DeviceType">Desktop</value>
+   <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">Desktop Qt 6.2.4 MinGW 64-bit</value>
+   <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">Desktop Qt 6.2.4 MinGW 64-bit</value>
+   <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">qt.qt6.624.win64_mingw_kit</value>
+   <value type="qlonglong" key="ProjectExplorer.Target.ActiveBuildConfiguration">0</value>
+   <value type="qlonglong" key="ProjectExplorer.Target.ActiveDeployConfiguration">0</value>
+   <value type="qlonglong" key="ProjectExplorer.Target.ActiveRunConfiguration">1</value>
+   <valuemap type="QVariantMap" key="ProjectExplorer.Target.BuildConfiguration.0">
+    <value type="int" key="EnableQmlDebugging">0</value>
+    <value type="QString" key="ProjectExplorer.BuildConfiguration.BuildDirectory">D:\qt6\untitled1\build\Desktop_Qt_6_2_4_MinGW_64_bit-Debug</value>
+    <value type="QString" key="ProjectExplorer.BuildConfiguration.BuildDirectory.shadowDir">D:/qt6/untitled1/build/Desktop_Qt_6_2_4_MinGW_64_bit-Debug</value>
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.0">
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.0">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">QtProjectManager.QMakeBuildStep</value>
+      <value type="bool" key="QtProjectManager.QMakeBuildStep.QMakeForced">false</value>
+      <valuelist type="QVariantList" key="QtProjectManager.QMakeBuildStep.SelectedAbis"/>
+     </valuemap>
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.1">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.MakeStep</value>
+     </valuemap>
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">2</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">æ„å»º</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ„å»º</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Build</value>
+    </valuemap>
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.1">
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.0">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.MakeStep</value>
+      <value type="QString" key="Qt4ProjectManager.MakeStep.MakeArguments">clean</value>
+     </valuemap>
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">1</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">æ¸…é™¤</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ¸…é™¤</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Clean</value>
+    </valuemap>
+    <value type="int" key="ProjectExplorer.BuildConfiguration.BuildStepListCount">2</value>
+    <value type="bool" key="ProjectExplorer.BuildConfiguration.ClearSystemEnvironment">false</value>
+    <valuelist type="QVariantList" key="ProjectExplorer.BuildConfiguration.CustomParsers"/>
+    <value type="bool" key="ProjectExplorer.BuildConfiguration.ParseStandardOutput">false</value>
+    <valuelist type="QVariantList" key="ProjectExplorer.BuildConfiguration.UserEnvironmentChanges"/>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">Debug</value>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.Qt4BuildConfiguration</value>
+    <value type="int" key="Qt4ProjectManager.Qt4BuildConfiguration.BuildConfiguration">2</value>
+   </valuemap>
+   <valuemap type="QVariantMap" key="ProjectExplorer.Target.BuildConfiguration.1">
+    <value type="QString" key="ProjectExplorer.BuildConfiguration.BuildDirectory">D:\qt6\MyProject0430</value>
+    <value type="QString" key="ProjectExplorer.BuildConfiguration.BuildDirectory.shadowDir">D:/qt6/MyProject0430</value>
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.0">
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.0">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">QtProjectManager.QMakeBuildStep</value>
+      <value type="bool" key="QtProjectManager.QMakeBuildStep.QMakeForced">false</value>
+      <valuelist type="QVariantList" key="QtProjectManager.QMakeBuildStep.SelectedAbis"/>
+     </valuemap>
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.1">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.MakeStep</value>
+     </valuemap>
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">2</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">æ„å»º</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ„å»º</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Build</value>
+    </valuemap>
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.1">
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.0">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.MakeStep</value>
+      <value type="QString" key="Qt4ProjectManager.MakeStep.MakeArguments">clean</value>
+     </valuemap>
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">1</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">æ¸…é™¤</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ¸…é™¤</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Clean</value>
+    </valuemap>
+    <value type="int" key="ProjectExplorer.BuildConfiguration.BuildStepListCount">2</value>
+    <value type="bool" key="ProjectExplorer.BuildConfiguration.ClearSystemEnvironment">false</value>
+    <valuelist type="QVariantList" key="ProjectExplorer.BuildConfiguration.CustomParsers"/>
+    <value type="bool" key="ProjectExplorer.BuildConfiguration.ParseStandardOutput">false</value>
+    <valuelist type="QVariantList" key="ProjectExplorer.BuildConfiguration.UserEnvironmentChanges"/>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">Release</value>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.Qt4BuildConfiguration</value>
+    <value type="int" key="Qt4ProjectManager.Qt4BuildConfiguration.BuildConfiguration">0</value>
+    <value type="int" key="QtQuickCompiler">0</value>
+   </valuemap>
+   <valuemap type="QVariantMap" key="ProjectExplorer.Target.BuildConfiguration.2">
+    <value type="int" key="EnableQmlDebugging">0</value>
+    <value type="QString" key="ProjectExplorer.BuildConfiguration.BuildDirectory">D:\qt6\untitled1\build\Desktop_Qt_6_2_4_MinGW_64_bit-Profile</value>
+    <value type="QString" key="ProjectExplorer.BuildConfiguration.BuildDirectory.shadowDir">D:/qt6/untitled1/build/Desktop_Qt_6_2_4_MinGW_64_bit-Profile</value>
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.0">
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.0">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">QtProjectManager.QMakeBuildStep</value>
+      <value type="bool" key="QtProjectManager.QMakeBuildStep.QMakeForced">false</value>
+      <valuelist type="QVariantList" key="QtProjectManager.QMakeBuildStep.SelectedAbis"/>
+     </valuemap>
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.1">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.MakeStep</value>
+     </valuemap>
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">2</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">æ„å»º</value>
+     <value type="QString" keû="PrïkectEpqlkÒe.ProjestKoNLigurctmk.EisplaYjaíg2.&„å³¾<.~e,we>
+  $(=vanue txpE="YWVrioF( ceY6bPbojåCtMxğmmre2.PbojeãdCOnfhguöitiïn:Id#6Prkja#tGxpLovar.â}àlduersnCuild>/vcHµÅ.Š    </v!jUme>    <valõem!phty e=2QVâry)nuMàp" keY- ProneC4D|pnoruz.Bta~`con'açuradion.ÂTiNdSôexÄmòu.1a>    %|Al}çmaP$dype½"Qvaf9a~tMap" ëey=bPr~j%côEXpd+re2/@uildte´isd.Ãtepn0">
+     (<öAlue 4}pE9bg/L& ke}y"Projecte|`lk{%q>@u)däStp.Enablåd":tr5Å|/value>
+€` "# =vqlue tYp-="QCt2igg¢ k%{-*PrOjeâtUxpìoreâ6PronecpC/~dmçwravémo.ID">QttPrïjegpManager*Ma*eS4ep</V`lee:
+`¨    >|aü]e0ty0e="U[trino" kEy"YTt@roJdat]!fagåp,MekeSTEp.MákeQòfuímnps">blean</vAlue>& "  >/6!èuema`>
+ "  !<xqdue tyxe=*qmoJ'long#$kEY-"Pz~ectÅj0|nzer`u)ldSdepLmst.StepsCountf:!=/öslue:
+ * $ <w`iUE ty0g<cQQtpi.g" cey="ProjucôExbm/rer.Prok-btCon&eguratkn®DL&a=lTDxcPìa9^a-e>æ¨…é™¤</value>" b  "<vAlu!$pqp%="QString `kE}="PRo*åcôEiólorer.@rozectÃonfifuzáõiOl<LIspn@qame">®¸…é™¦>íâclPe>­1    <vanaD!tqp="ESt2il'b cqx=2Drkb%ktEXxl>rdrRroj$btKojdxgurdpioN.I`">Prob4g4Ghplorev,Â}ildÓtepw®claan<.válua>E
+  0|'V!duEmaò=
+   !<vanue0|y2d4#inô"$kei<'ProNgatErloreò.Bõyl$Cm~v©gucatloî/BwÉleSråbListouïd"6=/valuG
+  " v`luu tıpE=¢rod  key= rozäãp…x`LorgR.wildKonfiguratinn.cleaâs}stgeezviòoîmeot">gaìsE</vblvE>J ( !<vAlueäowt!t}`a"QTa2aA.pLést"*+ey="Pò/ÂdctAXploZ%b.BuYL`ColbiîurutiMn®AwctomXabserw¢/>
+  ° <vcxue(äqpd½"bol"!key<"Prmjec´gxplorås.@qyldConghqrA4á/o*X	róeWtandardßut ut*>¦alse¼/tA$ud>  t¢|6aìuelisö`eype=:VaR+antLcst@+eù}2PPoneatAxplormrnBuhmdCondiwupatib>UswzEfv)ronmentChanfew".6
+¢`  ,vanue!tqxe)&QW4ring" +e9="PsojåctÍxRlorerPbohgcôCnfiguòQuion/LysxLaynama">PRofila</4clue>-
+ " ¢âadw%"tyqe"Q[trine" ke9&QrkjmcôExplOruğ.trojgctondibu&!thïn®iä"6Qd6PsgjecôMena‡ernYt4BuhldCgnvigvratmoj¼'ralto6    |vánıe!|ype- ijt†!ke{="QT4ProjectMOaggsnQp4BuildCnnFIe5cqtyïn¾B5imdC=l`iguradikn"0œv`ìuE> , $´wcLwe tyre½")ntb cu}5ªQuQ5i'kComPklar¢?0=/öal}e>
+   %<alue"tYğe-"int" kdy="Separat%FÅ"5gIof."60<®vanuå>M
+   </raìuumat6
+ ! =váüõå$ôÙpe}*qLonglong" key="ProjectExplorer.Target.BuildConfigurationCount">3</value>
+   <valuemap type="QVariantMap" key="ProjectExplorer.Target.DeployConfiguration.0">
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.0">
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">0</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">éƒ¨ç½²</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Diqpl!¹amgª>éƒˆï¹²<+vñlud>
+`"   <va<}e type¢QQtByng"àjey}"rojEctEhrègòdr.Projec^CnnGiouòatho..ydPrgzabTD8ğlorgr-@õIldSt!ps.Dexìgy-6áDte>`$ <oöAluemap>J  1 <~alte`vypey"In|*!key"Pznj%cfÄxXLOverBUilDG~nVigu2!tioN.BuilDWtepLystCOunt"/0</vahud
+   "<va|uDmap tyde&SVa{iantÍaq"$kg9="PrjjectEXrîoö`B>FepìoysmäoigwrapIO.¢CustoíData¢/>
+ 4  <~alue tyre= jool&"ëe}= Pboje#tEøpìîr%r.DeplmyCOnfigtrat+on.CusTiiDadaDoabLed"<>amse,/¶#ìue>M0   ¼vqlwe tyqm½"XPtryo#" +ey½"Pro*åct8xl/re2.P²o*ectCof‚ieur!t)on.Id">Uqoj-ctExtloz¡r.DefAUmtD!plkyOob.)ourc6iOn</walt%~
+ ` <'valuemirN
+   <"alíC 4yre"qx/îgeonÇ" key="Pro*egtÅxpLormV.Virgpt.D%plgyÃon$igt2etionA_õnt¢>1</wilee6 ( \falu%éer ta`e}"Qvavianumáp" kmy="puoêectÍxploÒe"®Ôaòwe|&B5jColfiguration*0"¾"  B<value type="booh"!co(9"A®lyzgr&Perf.Setthng3.UóeÇloÂaneÔt{fgs::4r}e8)tamõm~
+  " <vamuf uype5"bol" {e}=£@lanYzm2.Qmhrofidur.Cet4ingQ.UseGlobqlSetvings2ştR5e6-~alue~
+ p  $Vcluå `}pe5")jt" key%!Ana,}zer.AnäRi~d.a.lbind>Co[tgroct¢~0</~h|pe<
+  $¤4vclue2tiğe=2bom|  jmy="	nAhq~eb.valgrifd.SeutéjgC/UseGloçylSe|4iNcs">tr}e<.fçlTe:    <vhlqE<iwv Qypdı:QFqR)	îtLi2ô# ke9=ªSupTomottpwtZarsErw/>=Š (h <velue tYpe="mnt"0ûey½ *e~vmsoNmeotA{pect&Faså">2/&)ltd^  0 <va|Uulkwt type52[Vav!antLyrd" oey="PE>Envùro.muntaópect.Cha.ge3bo>J$   ¼tal}e(vypf9"bOol" kÅy"PEnEnvibnnaånvrp%ct½PrmotÏjRuJ¢.mal3e¸?æclt}~
+ ê  <vadue Uyqe="sSTrinF`iuy8"ĞeröRecnptArc1Id+?-e spU-c{c.us /%b`.)gra0l 'qUot;`waff,096&qtot: -B 052=.valuå>-    <va|qe typt<"QStpilg&1k9="PbOje#tExPäorex>Pò/*es|CÏjfagurap-oj.DisplayBa}eâ.t,titleä1:</v!lua~
+j,(0<6Al1e$Uype="YQtpI~Ç& key= ĞrKkcctExplorer>PpojecôoNfkfurHtinNÉd">d4rojectÏl^aoer>Q05òtnSg^diourávioN{D:/qV6/u~titnal1S 4,s2/uvtitle$0.1âo</3!,ue<
+    <6álue ´]på?"StvIjg"`ke;="RrlnmctExplorErnR5NCoîfygurAôako/Bukl¥Ieû 6T:'ut6ouleiTMmd1_ *"0-Un|étldl1.p2o$?vi|ue7
+    <valtmtipg%"booLëay=ªTzmJec4Expjîrar>unÂonfigurewiOl.ÃqstomiZ%d"6vrua<ïv`mum>+  & <^`(Ue tyPg="Boom* kuy}runC/næmgurEthol,s-Cv`De"5wgeruĞ~":true<¯wahtu>
+ "  <vaìqe type="bon("(ëeyy"RqN`>nfiw5bqtigì.Õseybb`vYSecrGhPaphb<tr7g<+ze.ue>Š(   =v!due tyğg<"boo,*(oe9=cRuzConâigubatiOï>USeQml@mbqgçm~Aåô?"6tue¼?v`luE>M"  <&vaLem10>Š!  4wamudmaP tyğu=bQFirhAntMap ke9)"PzoªE#tir,zgr>Targwu.Ru~Cíndégu:ation.5">
+    <nqlugèyqe=cfool"!key=#ánalqzmr.Ğivf.SettingS.UsuloraLSeXtincr*?true=/veLÕe>
+ 0( >vaìUd py0d="f{ol#°Ke{<"Qoa|9zer>QMlPzoFéleV1Settjfg{.UseGloBAìSDtpin'ó":tbue=/raee>#`((<valud tyYg=#iNt"key*An@lyzev.VqlgrineCihhgbidä.CïctDoRmat">2</²alud:-
+    <valwu voPd"bool" ke} Anali:mr.Wal'SkNm.Settines
+Us%GdngcnSeut-Oew"?drue4balug<    <vqlQaliwôaty\c="QW²IajdList*0k%x"ÃuwtogKutpevParser{"¿¾    >valuå typå=ban6" ke{}*ÀE.Anvépohod®tAcpesv.Bésd€>²</v%nue<E*`p  <r!l5ulis^ t}pe=#QVarhhîôDlst" meyµ&PE+En~iöon-entasteCp.c(anges /.	š    <sadõety`g="booh¢ kdiy"QE.Env)rojmgntCspeg|+Prhn\MnR}n >îilsE</vamqç."   ,vQMua!tyğe"QQdrmngxkeY< PmrfrecoräarccIe$.-e c"u-aùcdes ,mCahl(eRaql .qUot;d7arf,4092&Quo¼; -V$25</Value¾
+ ! ,vamuåbtyPe="ñStrang" oey?&XRojebtxPloRernrvkjmatCoîgh&usc4yon.Disp,myName#>u-vitded“<viltá>j"  à<V1lum¡Ty`e"ÓStrmng* {ex<2Ğrohectx2lorar>qrëlecuS+ffigÕxátion.Ed">Qp4PwojectMana'mr.Su4PunAkîdyguRatIon:D:/qt´/MyPbjeãô²430/entiTlEd1.ppg<+Va\uá:
+   "<vcjuå uhra7"QSprinf""ëeq9bPpojectEhplo2EònRu.COknicUratùon,Bõyldkey:?D:.qt6/MYPro(e#T0430nuntitLed1.prm</valge>    |faluı pÙpe=`kw|"0kuó="ĞsjDctExphora6.R}fCoff)f5rata~.,u3tohiúgd¢^pue<¯Eamue>L   0<öalu%0txpd=#jokL& ey="Ru>kofviçõRaPiof.]sUCdpDebuggerAu\n>trõE|/tamqe<
+! !!<value¸ôixe>"jool* keY{"runBdNfiGu2A|ign(]seLéâra2ySe!rchP`|i">urua4/f!|pu>  ! <tá,5e`tùqe= bn'ì" oey=ªrunSnngmeurAtm/¾.U3dQemDebuggerAwôï"~usu$¼?fa,ue>J! !"¼öa,ue tùpå="Q[trino" ce1¬"ÒenCnfAcuâatyof.×OÒ{éFeireCpor9Œ%ålaUlt">D:¯qt6/}otitl%d!®+uind/Duói4op_Qp]4_:_4_MinGW_4_bid,DEbuU<~alwE
+` !<?fñ~uem!p®=ˆa( ¼÷!lue0Type=*qlo~g­olg0iey=#PrkêecôMxploódR.TapCev.RQîGonfégurağioCowot >24/falue~I( </rilUemb0>-
+ </laô`>!<davj>
+  <tAriaâde>rojeatGxplrer®Poêegp&Farged.1</vat(mBhe6
+  <valtelap type}"QVariçntap#:0  8vaul TyrE=*QRtri}g" key=*@avicePyPe`>Aîfboif.Dezice.4{9e¼.v!Le` *<vamqe txpg=2Q[4bij'" +ey="rmXactE8pNorur.ànjecdSoNfIgur!ti/n.efaendDispìai^ame">å®‘Å“ Yt 6f5." ALanm)aªm64-v:a<)v!dUeM
+$$ =val5e f1pm="ISvpin'" cey=&PRoêac|Explkr`V'ğòojecdKm~féguúağion.Di{pla#Zaoe"ºå®õˆ³ Q4:6.5.3 Cmáfk!ar)<-t8a9ivaDum>$(`vámwE`üypå="QSt3Éng6 key<PrOndktExplorgr/r`oøEctConfi'wratiÿ..Ieb[b&e03f1f)801u-102;-3sb-&fqD"·7±s7g½<-t!lue?-Ú"`<valqe tyqe="ñlnlglong&,iEy="ProJátEhxlKZmv&TrgEtAc4ite@eildCOnfigu~AdÍîN¢>0</va|u%¾
+$  <valuM uÙ{e<"qLïnelong" {ey=jProêecpExpooreb$Uarnåt,ActivåFplmyÃo.bÉçqratkmN 0</vaìEe-   <vahue txxe}¢Qnnnglo~g* kw8="P2oêectxx|ovur®Pargeô.ActérdRunBznfigu2avioj&>0</vplue¾	
+ @ =valeemHP ti0e="UR1RAntÅ`p" key="Pr'hccuQxqlore2.\i2get.B%éhlÂkofigusáôao..0"<	J    =4a,e@ôypd="iïT" ke{=2EnqrleYí|Debuoga|g?</ò!ìu->
+    <6alqe¨typd=¢Qsôinf" ke}="ĞpojecxQxğ,ver/JuIhtÃonfiwusatio.Bvéld$izgctrq",T:Tqu6\g(th4le$!\Beélä\YT^6_=_#^Claîg_ase_t(a)Lm`Ug/value>
+`   8vdl5a öYrm="QS|ring" key"ProjestMøplorå2>BqiLuConfigwòat!o..RuIlliREj%gòyos|atofDyr#>F:?qt¶/unti|ledq/FuiläoÑu_6]_C,angŞarm4t_v8a-dubug</vilU%¾Z   !<vaLõeoae öypà½ QÖarYantMap"0Key5*@sofctxğlïbm2Buil$ConbiGurapimn.Btm|tS5eğ\i{4.0"w
+ 0  <walueeap tñ0e5PÖarmantMap6 key="Xrojeã°EhpmosFò,BUild4gpList.Ñdw@.0"<-
+ `p*  <valõu <{pe="b/ol $kex=bprkâmctExp,oreB.B5kldSt%`nÁfá`lad">6rte</walue>
+ `0 ) <value tyT%½"QSTbkng#!Ie{="Srozectw8plfêeS.Dr_kgctCnnnigur`Tiï>.Il">Stc/jectMaliger.ekeNuihÄCve<,vaïee>Š!   "b<vA,ta ty0u­"âool* key="Q4PrîjåcumQnágEr&QMc+eBeilDSpepnQLQkuBozgee">Fámse<¯6aiee6
+!$ (  <|amu`list typa="QV`rii.4Lis|odi=bqthrojacdMa.0fGR.QLakeBtèldtep.Sald`t`uAbis"5>j  $  <+4amuemap>0à   ¾valuek!phT{pe=QV!riantMar" keé=¢PrïjEs4M|pèorur.uIMdstepL}wt.Step®1"
+!  00 5vad}e pypå&boj# key="XòoHdc4E8ploser.CuildS4Ep.mnableå">ôsue<#~alud>
+(  0  6a|wd type-"QYdbøîc" kÅy="PPojeC~Explïrwr/PaíhaãôBooFigssñtion.É$">Pô4Pr/jectMajaoeb.MácESömP</Tå,õe<
+   !¤</vql÷eÍaP>/
+     |v`luemap p}pe-"QVcr)anT]!p" Kem="PxoJectExñloúeòhBuilDWue`LYs|.Suep.3"
+  ($  <~`$u% tyda&co/l" key="PrmêåctuyğmgpEr.Bu9~dS4ep.Dlóblåd"¾druw:¯şclue>
+ h "  /value typm="QS<ring" key="Projec|EHPl}Rgò.Xrojm*ôCknfifu3ataol.ió`layNaeA">å¦äˆ¿åŠ”§”¨ç¨«åúç‡â°æ¦<ovaìuå=
+(" (!¨|vahue tyre="QStzéng2 jeq}"PrOj/cpEPx}zer"Projea%Cknghvwra|yOn&M&#?Qt$Q3ojågtManágår.EndrohõPackag%InstilåavimnStuğ8/vilUå>
+`    ,/raE÷emapŞ   `©falqdm`0 uyru<¢QW!rmqîuMAp"!key=&ProjdctExğlkr%r.beidmRtmplist.Steğn3"¾6  (  >f!lud`type="QSprin'2 kuy"
+uildTisgduSdk¢/antsgi4-#4</vAlue.‚"  (!<valwe)pypm­"QSvryng" ogy=&BuIìetnçirTErsion"></rao=eBa ¨ 0 <v`lõe type=¢IStriâe"`key½"j%qstmruLokapkoK*><vaiUa>
+ $  1<4qLte!Type= bkoh" key5"QrohectMiplorur.BwIldStep/Dnajàgä">\zuu</vqfumş
+ `    <~anw% vypi"QStréng!!kg9="Pro*uc4Er3lşòDr&HsjmstC¯ndiguRa|yonD`Cpda}Owme">æ„åù°å®9å‰— aPk<-valud>
+   ¤  vàìte typu="QStReîg" key="ProjebtE8tlorer.Òroj`ctCnfi'upa6ëon.Qt">@makerîåap]afC'eb.AndroiuBui}äCdktep<Valõe> (¡  r,/vcludmcp> 0!  ~vmlôe tsre<#1lo~glong"$Key"RrojectEøplOreò.uideSdepList.Wtdpsoun´"z$8»rAlug>
+8 0  8saLud |yPæQStbile" kEy<*sojebpEpzmo"er.PrjzìctOO,niwuratiïn.uwgcultE)spla;naée"æŸÅ»»</ôelõa.
+     <va|ue ô{pe9"qtring" keû=#p~oje#tUhvlÿsep,P2ozlatBol"Ùguvaôiof®Dys0layÎeme¦?æ„í»ú</6clue>
+0    <öalul"4yze="qS4sin'# ëuY="projectAxğlOpEr.Pskjec}ColfiGuratI,.[t"PpnjecdE|plmreâgB5+ndStEtu.Ctid`</válõE>
+  0`=oraüuelaD>I
+ ` ¤<vilu%iaQ vhpe="AF`rkantMAb" key<#ProzåcTAx0LgsrBUmmdKknIouradho^.BukìdStpÌist(3">
+    (,6aluamàp tùxa?"QĞirh!ntEep" g}Q½"Prg.ectUyrlorgb.BmmleStepLirt.Stap®c>
+$± `  ,rálue tyhe}bboïìæ key#ProzucfEyplorer.FuiLLSô!p.Eng`lEä">4r5A</vamUe>8      >v!l5e wype9ªQstqhlg +ey-"PROhestDxølor%R/PrÿjeãtSolnafuration*Iu"~TdtPr¬jektMÁnagex.LaëmQdep4/öaìue¾
+!¡!   >valua typD=#PtR+ng& kty="Q45PwOj-Gômaîag%smakdSÔqt.MaeArF5m!nüòc>glean<kvidue¾0$ ˆ <o>a|Uåmq0>     8jilte |y`å<"qlonu|mlg" jey="Pr/jGc4Exploğer.BU	l$WeeñÍãst*TeğsCouêt>1<ovalua>
+(!x <öahvd type<"QSvpinG" oey="Prm*e{tExp,oöm2>P2ojekTƒOnfagurqpin.de&aulTLirpìay^áO%#>æ¹…hÁ¤¬+fAnue> (   =tél=e typg=²ASdréng  key<"Proje#pD|Pdob%v.Prmjdg4Aojfégu2`u)OO.ysğLayLame">êØ„é´<7öam5l¾
+  $  v $ud(pype=¢QSt21nw$oGq9&Prohec4UxploweR.ProjEkdconfi'uratkkn.Y$*>BRnjectExplorer.CqiLdSteps+CleAn</wanue.J(   >·vaLuamap>
+    >fá ue t9xm5"ant'!Cey="Troâ`{tx0lorer.BuildConfÉå}Zq4ann.BuiidCtepListS'unpv38/va,ud>
+  `$<öahve u}pa="j~/l" éqt=£Pr/zestEø0mn2ez.[tildConfigub%ôi/n®GnearSqsôeeEnvqrofme.õ&~v`mse¼ova,u¥?
+$   <öa|Tehirt 5ypU="V!ráantLirğ" key?¢PòmêacôGxp|ob`b.Cu!läGgffig}"evion.ÃuSôomPaòs`2w"/"
+    <value!tYğd=*"gol"€cey} PrïhecdM8p.mres,Vuil$Knnfag5`!thïn.@abweSta.dard_w|0ut >val3m</vàhwe:
+ $  9va|uenió|$Tyxe}"Srara`®tLis|c aey="`rojec4DAploxaòBwileCongigura\)on.UÓerÅnvksonmdltBhanges">
+  ($<ra,um!txpe|!Art2ing" ke}?"@RobmctD|püoreò¬Ğrojecta/nfageratAoN.e`srdayFald">EecWg<nz`lue>
+  ( <vaìõe tyxe<"QString key="Qòo*djtExp.orgr®pzGhectAgfflouret{mî.I`">Qt<ÑRojuãtİaoiees*Qf^7IhdK/hfëgusápio8/vahe<
+    <v`lma Ty0'="in}" ë'y"Qö0RrïjeatÍanAoer.Ñt4BtilfAonfigÄrápénn&BuIldBonfiwratio¢¼6</velue>M
+&`$¼/tqleÁiap>a$ ,fa|uem@p Vype=¢AWa2iaît`p"`kmy="proêectDjğloÒ`b.dA{aEt.`e)läcnjfigu2auıo..1.
+ `  vel}g vypE="PSpr+ng !key="ProjdctAxğlgzer"uah`CoîfigurataonnJuilàDirebtorx"Dš\qt6\UìpiänmB1]buinn\Qv_6=_3[Cmiof_avm6t]V(é%Beleare4/dadqd¾`   <vbluå`t¹0%=‚AWğ`inw" {ey="Pro*%gtExq,ore2.BuiddConfyfurat)ol.JõildDiv%âôory.shAdnwÄcr2D:/ut/u/ditLád9+huild/Ñt_6O5_3_C,Ang_ağí¦$_n8a%Rdleàsa4/pahUe>
+$`! <~al5elat tYPå=Ra2MaîõL`T" keY="Ğ`O.ecuE`lmreR&BuimdConæiFdcitionnRuildStepList&"¾
+     ?rc,uemat(type="QTariqjtMap" key}*Qroúac5EzpLoreĞ>U)ldCtãpLact.Stepn0"  ! D$<tilee type="rool" key=b@rehectEqlorew.Bui}$tip.jarleä>|rue>/öqlw%>	Z2    <taltm0type="QStri.d" +e= PrjecgEx0lfar.XrojekdKFnfkeuzataMn.Id".AtPZojfBtmanAwer.QÍaKeBqildCtep|+v!Lue>
+  !   =ö!hõg tpe="bkod"0kdy="QdXsojggfMaî¥ger.ÑMakmÂuyl@[ôEp&POak%Flrced¢>falge|/value6
+$ ( `<vadqmlast$t9ra=2QFaréan|lésu"bkd}="QôQ2oZecôMan`geğ.QMaogJwildStep.ålecTetQbis"/>
+4  ( ,/v`Ìeaeap>
+  ! !<ralQe-c0 pype="QVA|iaotM!p"`key?"qrnzectEx|l)serBuhläRtepLMst.ótep&1">!(  ( :öeLuåav{rm="booì" {dx=*RrOJaktExqìïZ¤r.Buid$1ep.Ugebled"6prsõ</valuu>$"    =vilue*T9pe=+qStryng"¢kgy="TrnectD|pìkâez.Pğg*ebôSon&igqsa$ioo.Kd&>QdPRNjEgäMaïager>LakaQpep´/vA,ue¾%
+  "  <'rálueap
+ "" €|v%l5ekap ti`e="QapiqntM`p" cey=#ProjEctDiğ|oğEs.B5Il%QwupLi{d.Svap.2">  `! ,öalue04{pe=
+bogl" key="r/jgãtÍxpl/òar.Bui.äStep.EnaBlEd"®|rue<ra|ee
+¤     ¼w)luD v1rm="QCtr)ng" éey="prwêectEøploRdr.P2gjeãTConfigurCikN.DiSxlaiNa%E"¾á¤­åˆ¶¥º°Ç•ˆç¸ËÅºçš„æ•²¦®</value.­
+$ `  0taluu type=!ES4riko"`key- PVh%côDxğnoğer.PöoêEctCongmguvetH;î.Id":Xt4Ğrkjecp\afaGev®A~Dr/é(ÒackáwåinstaliaTi/[dab<¯value>-
+ D   /táduemap>   ! 8val=e(i` tí0eµ&QVásiqntIqp"¢ke{9&Pr/jdctE`plïpm2.uélätedLisU.3|qğ®2b.
+0  b" <tal÷e |ipe=¦QStÖinæ" ka{="BuIhd@ar'epS$c">a,drO+d,s4</value<…
+ 0 b  <vAlue tita9"QStòhjg" kei½"ÂeildToolóVersm-n"><ov!lue>M`    ¢}vhlue p{pe9"QWTrí,c" kåq="KexstoreLmãe4honf7</~Adc>
+$   0 ¼rálu%`t[pg}"bgol" key=2ProjecpGyplorer.BõildS|ep.Efab=ed">4rõd|?baì5e>
+   !  4ve|ue!|iÔe="Stribc¢(jex=ProjecpÅ|pmk÷ev.DrojectCo.fifuòatimo/isPeq{Neme">â„¥»ºå®‰ÅÍ—(AX</value>
+      ¼talue pype7"Sôring" kdq= P~ojec´øpìorer.PSoJe#tBonfiçuraTioN.t">Ù)dktPRojejtMaî`geb.InD2ciôBuilä@p£A4er<mvAlue>$$`  </VaduÅiqp>
+ &! ¡<viNõ% type,&ylMmgl?nw  imy= @pok%bt%hp|gper.JuillRtm0L#st,C4eòcK/tnt&?4</venue~
+   0 <talsE0tyòe-
+Ûtrifw 0Ke{=bPrnjuctExpdgser.Pr/NectConfseucaphïn.Öud!u,pDis0maz^aoå".æ„å»¾¬/v!üud>
+` 0" -vaLme`type="q3|rino& kmY}"P2ojuctEpplozer.rnª%#tConfiguration.DisplayName">æ„å»º</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Build</value>
+    </valuemap>
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.1">
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.0">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.MakeStep</value>
+      <value type="QString" key="Qt4ProjectManager.MakeStep.MakeArguments">clean</value>
+     </valuemap>
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">1</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">æ¸…é™¤</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ¸…é™¤</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Clean</value>
+    </valuemap>
+    <value type="int" key="ProjectExplorer.BuildConfiguration.BuildStepListCount">2</value>
+    <value type="bool" key="ProjectExplorer.BuildConfiguration.ClearSystemEnvironment">false</value>
+    <valuelist type="QVariantList" key="ProjectExplorer.BuildConfiguration.CustomParsers"/>
+    <value type="bool" key="ProjectExplorer.BuildConfiguration.ParseStandardOutput">false</value>
+    <valuelist type="QVariantList" key="ProjectExplorer.BuildConfiguration.UserEnvironmentChanges"/>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">Release</value>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.Qt4BuildConfiguration</value>
+    <value type="int" key="Qt4ProjectManager.Qt4BuildConfiguration.BuildConfiguration">0</value>
+   </valuemap>
+   <valuemap type="QVariantMap" key="ProjectExplorer.Target.BuildConfiguration.2">
+    <value type="int" key="EnableQmlDebugging">0</value>
+    <value type="QString" key="ProjectExplorer.BuildConfiguration.BuildDirectory">D:\qt6\untitled1\build\Qt_6_5_3_Clang_arm64_v8a-Profile</value>
+    <value type="QString" key="ProjectExplorer.BuildConfiguration.BuildDirectory.shadowDir">D:/qt6/untitled1/build/Qt_6_5_3_Clang_arm64_v8a-Profile</value>
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.0">
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.0">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">QtProjectManager.QMakeBuildStep</value>
+      <value type="bool" key="QtProjectManager.QMakeBuildStep.QMakeForced">false</value>
+      <valuelist type="QVariantList" key="QtProjectManager.QMakeBuildStep.SelectedAbis"/>
+     </valuemap>
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.1">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.MakeStep</value>
+     </valuemap>
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.2">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">å¤åˆ¶åº”ç”¨ç¨‹åºçš„æ•°æ®</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.AndroidPackageInstallationStep</value>
+     </valuemap>
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.3">
+      <value type="QString" key="BuildTargetSdk">android-34</value>
+      <value type="QString" key="BuildToolsVersion"></value>
+      <value type="QString" key="KeystoreLocation"></value>
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ„å»ºå®‰å“ APK</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">QmakeProjectManager.AndroidBuildApkStep</value>
+     </valuemap>
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">4</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">æ„å»º</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ„å»º</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Build</value>
+    </valuemap>
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.1">
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.0">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.MakeStep</value>
+      <value type="QString" key="Qt4ProjectManager.MakeStep.MakeArguments">clean</value>
+     </valuemap>
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">1</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">æ¸…é™¤</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ¸…é™¤</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Clean</value>
+    </valuemap>
+    <value type="int" key="ProjectExplorer.BuildConfiguration.BuildStepListCount">2</value>
+    <value type="bool" key="ProjectExplorer.BuildConfiguration.ClearSystemEnvironment">false</value>
+    <valuelist type="QVariantList" key="ProjectExplorer.BuildConfiguration.CustomParsers"/>
+    <value type="bool" key="ProjectExplorer.BuildConfiguration.ParseStandardOutput">false</value>
+    <valuelist type="QVariantList" key="ProjectExplorer.BuildConfiguration.UserEnvironmentChanges"/>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">Profile</value>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.Qt4BuildConfiguration</value>
+    <value type="int" key="Qt4ProjectManager.Qt4BuildConfiguration.BuildConfiguration">0</value>
+    <value type="int" key="SeparateDebugInfo">0</value>
+   </valuemap>
+   <value type="qlonglong" key="ProjectExplorer.Target.BuildConfigurationCount">3</value>
+   <valuemap type="QVariantMap" key="ProjectExplorer.Target.DeployConfiguration.0">
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.0">
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.0">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.AndroidDeployQtStep</value>
+     </valuemap>
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">1</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">éƒ¨ç½²</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">éƒ¨ç½²</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Deploy</value>
+    </valuemap>
+    <value type="int" key="ProjectExplorer.BuildConfiguration.BuildStepListCount">1</value>
+    <valuemap type="QVariantMap" key="ProjectExplorer.DeployConfiguration.CustomData"/>
+    <value type="bool" key="ProjectExplorer.DeployConfiguration.CustomDataEnabled">false</value>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.AndroidDeployConfiguration2</value>
+   </valuemap>
+   <value type="qlonglong" key="ProjectExplorer.Target.DeployConfigurationCount">1</value>
+   <valuemap type="QVariantMap" key="ProjectExplorer.Target.PluginSettings">
+    <valuelist type="QVariantList" key="AndroidDeviceAbis">
+     <value type="QString">arm64-v8a</value>
+     <value type="QString">armeabi-v7a</value>
+     <value type="QString">armeabi</value>
+    </valuelist>
+    <value type="QString" key="AndroidDeviceSerialNumber">84610343</value>
+    <value type="int" key="AndroidVersion.ApiLevel">29</value>
+   </valuemap>
+   <valuemap type="QVariantMap" key="ProjectExplorer.Target.RunConfiguration.0">
+    <value type="bool" key="Analyzer.Perf.Settings.UseGlobalSettings">true</value>
+    <value type="bool" key="Analyzer.QmlProfiler.Settings.UseGlobalSettings">true</value>
+    <value type="int" key="Analyzer.Valgrind.Callgrind.CostFormat">0</value>
+    <value type="bool" key="Analyzer.Valgrind.Settings.UseGlobalSettings">true</value>
+    <valuelist type="QVariantList" key="Android.PostStartShellCmdListKey">
+     <value type="QString"></value>
+    </valuelist>
+    <valuelist type="QVariantList" key="Android.PreStartShellCmdListKey">
+     <value type="QString"></value>
+    </valuelist>
+    <valuelist type="QVariantList" key="CustomOutputParsers"/>
+    <value type="int" key="PE.EnvironmentAspect.Base">0</value>
+    <valuelist type="QVariantList" key="PE.EnvironmentAspect.Changes"/>
+    <value type="bool" key="PE.EnvironmentAspect.PrintOnRun">false</value>
+    <value type="QString" key="PerfRecordArgsId">-e cpu-cycles --call-graph &quot;dwarf,4096&quot; -F 250</value>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName"></value>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.AndroidRunConfiguration:D:/qt6/untitled1_ 4.30/untitled1.pro</value>
+    <value type="QString" key="ProjectExplorer.RunConfiguration.BuildKey">D:/qt6/untitled1_ 4.30/untitled1.pro</value>
+    <value type="bool" key="ProjectExplorer.RunConfiguration.Customized">false</value>
+    <value type="bool" key="RunConfiguration.UseCppDebuggerAuto">true</value>
+    <value type="bool" key="RunConfiguration.UseQmlDebuggerAuto">true</value>
+   </valuemap>
+   <value type="qlonglong" key="ProjectExplorer.Target.RunConfigurationCount">1</value>
+  </valuemap>
+ </data>
+ <data>
+  <variable>ProjectExplorer.Project.Target.2</variable>
+  <valuemap type="QVariantMap">
+   <value type="QString" key="DeviceType">Android.Device.Type</value>
+   <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">å®‰å“ Qt 6.5.3 Clang x86_64</value>
+   <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">å®‰å“ Qt 6.5.3 Clang x86_64</value>
+   <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">{d441c426-7ac1-4039-9906-b988f431e9f4}</value>
+   <value type="qlonglong" key="ProjectExplorer.Target.ActiveBuildConfiguration">0</value>
+   <value type="qlonglong" key="ProjectExplorer.Target.ActiveDeployConfiguration">0</value>
+   <value type="qlonglong" key="ProjectExplorer.Target.ActiveRunConfiguration">0</value>
+   <valuemap type="QVariantMap" key="ProjectExplorer.Target.BuildConfiguration.0">
+    <value type="int" key="EnableQmlDebugging">0</value>
+    <value type="QString" key="ProjectExplorer.BuildConfiguration.BuildDirectory">D:\qt6\untitled1\build\Qt_6_5_3_Clang_x86_64-Debug</value>
+    <value type="QString" key="ProjectExplorer.BuildConfiguration.BuildDirectory.shadowDir">D:/qt6/untitled1/build/Qt_6_5_3_Clang_x86_64-Debug</value>
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.0">
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.0">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">QtProjectManager.QMakeBuildStep</value>
+      <value type="bool" key="QtProjectManager.QMakeBuildStep.QMakeForced">false</value>
+      <valuelist type="QVariantList" key="QtProjectManager.QMakeBuildStep.SelectedAbis"/>
+     </valuemap>
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.1">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.MakeStep</value>
+     </valuemap>
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.2">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">å¤åˆ¶åº”ç”¨ç¨‹åºçš„æ•°æ®</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.AndroidPackageInstallationStep</value>
+     </valuemap>
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.3">
+      <value type="QString" key="BuildTargetSdk">android-34</value>
+      <value type="QString" key="BuildToolsVersion"></value>
+      <value type="QString" key="KeystoreLocation"></value>
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ„å»ºå®‰å“ APK</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">QmakeProjectManager.AndroidBuildApkStep</value>
+     </valuemap>
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">4</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">æ„å»º</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ„å»º</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Build</value>
+    </valuemap>
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.1">
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.0">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.MakeStep</value>
+      <value type="QString" key="Qt4ProjectManager.MakeStep.MakeArguments">clean</value>
+     </valuemap>
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">1</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">æ¸…é™¤</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ¸…é™¤</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Clean</value>
+    </valuemap>
+    <value type="int" key="ProjectExplorer.BuildConfiguration.BuildStepListCount">2</value>
+    <value type="bool" key="ProjectExplorer.BuildConfiguration.ClearSystemEnvironment">false</value>
+    <valuelist type="QVariantList" key="ProjectExplorer.BuildConfiguration.CustomParsers"/>
+    <value type="bool" key="ProjectExplorer.BuildConfiguration.ParseStandardOutput">false</value>
+    <valuelist type="QVariantList" key="ProjectExplorer.BuildConfiguration.UserEnvironmentChanges"/>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">Debug</value>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.Qt4BuildConfiguration</value>
+    <value type="int" key="Qt4ProjectManager.Qt4BuildConfiguration.BuildConfiguration">2</value>
+   </valuemap>
+   <valuemap type="QVariantMap" key="ProjectExplorer.Target.BuildConfiguration.1">
+    <value type="QString" key="ProjectExplorer.BuildConfiguration.BuildDirectory">D:\qt6\untitled1\build\Qt_6_5_3_Clang_x86_64-Release</value>
+    <value type="QString" key="ProjectExplorer.BuildConfiguration.BuildDirectory.shadowDir">D:/qt6/untitled1/build/Qt_6_5_3_Clang_x86_64-Release</value>
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.0">
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.0">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">QtProjectManager.QMakeBuildStep</value>
+      <value type="bool" key="QtProjectManager.QMakeBuildStep.QMakeForced">false</value>
+      <valuelist type="QVariantList" key="QtProjectManager.QMakeBuildStep.SelectedAbis"/>
+     </valuemap>
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.1">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.MakeStep</value>
+     </valuemap>
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.2">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">å¤åˆ¶åº”ç”¨ç¨‹åºçš„æ•°æ®</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.AndroidPackageInstallationStep</value>
+     </valuemap>
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.3">
+      <value type="QString" key="BuildTargetSdk">android-34</value>
+      <value type="QString" key="BuildToolsVersion"></value>
+      <value type="QString" key="KeystoreLocation"></value>
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ„å»ºå®‰å“ APK</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">QmakeProjectManager.AndroidBuildApkStep</value>
+     </valuemap>
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">4</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">æ„å»º</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ„å»º</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Build</value>
+    </valuemap>
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.1">
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.0">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.MakeStep</value>
+      <value type="QString" key="Qt4ProjectManager.MakeStep.MakeArguments">clean</value>
+     </valuemap>
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">1</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">æ¸…é™¤</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ¸…é™¤</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Clean</value>
+    </valuemap>
+    <value type="int" key="ProjectExplorer.BuildConfiguration.BuildStepListCount">2</value>
+    <value type="bool" key="ProjectExplorer.BuildConfiguration.ClearSystemEnvironment">false</value>
+    <valuelist type="QVariantList" key="ProjectExplorer.BuildConfiguration.CustomParsers"/>
+    <value type="bool" key="ProjectExplorer.BuildConfiguration.ParseStandardOutput">false</value>
+    <valuelist type="QVariantList" key="ProjectExplorer.BuildConfiguration.UserEnvironmentChanges"/>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">Release</value>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.Qt4BuildConfiguration</value>
+    <value type="int" key="Qt4ProjectManager.Qt4BuildConfiguration.BuildConfiguration">0</value>
+   </valuemap>
+   <valuemap type="QVariantMap" key="ProjectExplorer.Target.BuildConfiguration.2">
+    <value type="int" key="EnableQmlDebugging">0</value>
+    <value type="QString" key="ProjectExplorer.BuildConfiguration.BuildDirectory">D:\qt6\untitled1\build\Qt_6_5_3_Clang_x86_64-Profile</value>
+    <value type="QString" key="ProjectExplorer.BuildConfiguration.BuildDirectory.shadowDir">D:/qt6/untitled1/build/Qt_6_5_3_Clang_x86_64-Profile</value>
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.0">
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.0">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">QtProjectManager.QMakeBuildStep</value>
+      <value type="bool" key="QtProjectManager.QMakeBuildStep.QMakeForced">false</value>
+      <valuelist type="QVariantList" key="QtProjectManager.QMakeBuildStep.SelectedAbis"/>
+     </valuemap>
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.1">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.MakeStep</value>
+     </valuemap>
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.2">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">å¤åˆ¶åº”ç”¨ç¨‹åºçš„æ•°æ®</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.AndroidPackageInstallationStep</value>
+     </valuemap>
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.3">
+      <value type="QString" key="BuildTargetSdk">android-34</value>
+      <value type="QString" key="BuildToolsVersion"></value>
+      <value type="QString" key="KeystoreLocation"></value>
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ„å»ºå®‰å“ APK</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">QmakeProjectManager.AndroidBuildApkStep</value>
+     </valuemap>
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">4</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">æ„å»º</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ„å»º</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Build</value>
+    </valuemap>
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.1">
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.0">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.MakeStep</value>
+      <value type="QString" key="Qt4ProjectManager.MakeStep.MakeArguments">clean</value>
+     </valuemap>
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">1</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">æ¸…é™¤</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ¸…é™¤</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Clean</value>
+    </valuemap>
+    <value type="int" key="ProjectExplorer.BuildConfiguration.BuildStepListCount">2</value>
+    <value type="bool" key="ProjectExplorer.BuildConfiguration.ClearSystemEnvironment">false</value>
+    <valuelist type="QVariantList" key="ProjectExplorer.BuildConfiguration.CustomParsers"/>
+    <value type="bool" key="ProjectExplorer.BuildConfiguration.ParseStandardOutput">false</value>
+    <valuelist type="QVariantList" key="ProjectExplorer.BuildConfiguration.UserEnvironmentChanges"/>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">Profile</value>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.Qt4BuildConfiguration</value>
+    <value type="int" key="Qt4ProjectManager.Qt4BuildConfiguration.BuildConfiguration">0</value>
+    <value type="int" key="SeparateDebugInfo">0</value>
+   </valuemap>
+   <value type="qlonglong" key="ProjectExplorer.Target.BuildConfigurationCount">3</value>
+   <valuemap type="QVariantMap" key="ProjectExplorer.Target.DeployConfiguration.0">
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.0">
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.0">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.AndroidDeployQtStep</value>
+     </valuemap>
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">1</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">éƒ¨ç½²</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">éƒ¨ç½²</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Deploy</value>
+    </valuemap>
+    <value type="int" key="ProjectExplorer.BuildConfiguration.BuildStepListCount">1</value>
+    <valuemap type="QVariantMap" key="ProjectExplorer.DeployConfiguration.CustomData"/>
+    <value type="bool" key="ProjectExplorer.DeployConfiguration.CustomDataEnabled">false</value>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.AndroidDeployConfiguration2</value>
+   </valuemap>
+   <value type="qlonglong" key="ProjectExplorer.Target.DeployConfigurationCount">1</value>
+   <valuemap type="QVariantMap" key="ProjectExplorer.Target.PluginSettings">
+    <valuelist type="QVariantList" key="AndroidDeviceAbis">
+     <value type="QString">x86_64</value>
+    </valuelist>
+    <value type="QString" key="AndroidDeviceSerialNumber"></value>
+    <value type="int" key="AndroidVersion.ApiLevel">29</value>
+   </valuemap>
+   <valuemap type="QVariantMap" key="ProjectExplorer.Target.RunConfiguration.0">
+    <value type="bool" key="Analyzer.Perf.Settings.UseGlobalSettings">true</value>
+    <value type="bool" key="Analyzer.QmlProfiler.Settings.UseGlobalSettings">true</value>
+    <value type="int" key="Analyzer.Valgrind.Callgrind.CostFormat">0</value>
+    <value type="bool" key="Analyzer.Valgrind.Settings.UseGlobalSettings">true</value>
+    <valuelist type="QVariantList" key="Android.PostStartShellCmdListKey">
+     <value type="QString"></value>
+    </valuelist>
+    <valuelist type="QVariantList" key="Android.PreStartShellCmdListKey">
+     <value type="QString"></value>
+    </valuelist>
+    <valuelist type="QVariantList" key="CustomOutputParsers"/>
+    <value type="int" key="PE.EnvironmentAspect.Base">0</value>
+    <valuelist type="QVariantList" key="PE.EnvironmentAspect.Changes"/>
+    <value type="bool" key="PE.EnvironmentAspect.PrintOnRun">false</value>
+    <value type="QString" key="PerfRecordArgsId">-e cpu-cycles --call-graph &quot;dwarf,4096&quot; -F 250</value>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName"></value>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.AndroidRunConfiguration:D:/qt6/untitled1/untitled1.pro</value>
+    <value type="QString" key="ProjectExplorer.RunConfiguration.BuildKey">D:/qt6/untitled1/untitled1.pro</value>
+    <value type="bool" key="ProjectExplorer.RunConfiguration.Customized">true</value>
+    <value type="bool" key="RunConfiguration.UseCppDebuggerAuto">true</value>
+    <value type="bool" key="RunConfiguration.UseQmlDebuggerAuto">true</value>
+   </valuemap>
+   <value type="qlonglong" key="ProjectExplorer.Target.RunConfigurationCount">1</value>
+  </valuemap>
+ </data>
+ <data>
+  <variable>ProjectExplorer.Project.Target.3</variable>
+  <valuemap type="QVariantMap">
+   <value type="QString" key="DeviceType">Desktop</value>
+   <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">Desktop Qt 6.5.3 MinGW 64-bit</value>
+   <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">Desktop Qt 6.5.3 MinGW 64-bit</value>
+   <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">qt.qt6.653.win64_mingw_kit</value>
+   <value type="qlonglong" key="ProjectExplorer.Target.ActiveBuildConfiguration">0</value>
+   <value type="qlonglong" key="ProjectExplorer.Target.ActiveDeployConfiguration">0</value>
+   <value type="qlonglong" key="ProjectExplorer.Target.ActiveRunConfiguration">0</value>
+   <valuemap type="QVariantMap" key="ProjectExplorer.Target.BuildConfiguration.0">
+    <value type="int" key="EnableQmlDebugging">0</value>
+    <value type="QString" key="ProjectExplorer.BuildConfiguration.BuildDirectory">D:\qt6\untitled1\build\Desktop_Qt_6_5_3_MinGW_64_bit-Debug</value>
+    <value type="QString" key="ProjectExplorer.BuildConfiguration.BuildDirectory.shadowDir">D:/qt6/untitled1/build/Desktop_Qt_6_5_3_MinGW_64_bit-Debug</value>
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.0">
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.0">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">QtProjectManager.QMakeBuildStep</value>
+      <value type="bool" key="QtProjectManager.QMakeBuildStep.QMakeForced">false</value>
+      <valuelist type="QVariantList" key="QtProjectManager.QMakeBuildStep.SelectedAbis"/>
+     </valuemap>
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.1">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.MakeStep</value>
+     </valuemap>
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">2</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">æ„å»º</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ„å»º</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Build</value>
+    </valuemap>
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.1">
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.0">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.MakeStep</value>
+      <value type="QString" key="Qt4ProjectManager.MakeStep.MakeArguments">clean</value>
+     </valuemap>
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">1</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">æ¸…é™¤</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ¸…é™¤</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Clean</value>
+    </valuemap>
+    <value type="int" key="ProjectExplorer.BuildConfiguration.BuildStepListCount">2</value>
+    <value type="bool" key="ProjectExplorer.BuildConfiguration.ClearSystemEnvironment">false</value>
+    <valuelist type="QVariantList" key="ProjectExplorer.BuildConfiguration.CustomParsers"/>
+    <value type="bool" key="ProjectExplorer.BuildConfiguration.ParseStandardOutput">false</value>
+    <valuelist type="QVariantList" key="ProjectExplorer.BuildConfiguration.UserEnvironmentChanges"/>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">Debug</value>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.Qt4BuildConfiguration</value>
+    <value type="int" key="Qt4ProjectManager.Qt4BuildConfiguration.BuildConfiguration">2</value>
+   </valuemap>
+   <valuemap type="QVariantMap" key="ProjectExplorer.Target.BuildConfiguration.1">
+    <value type="QString" key="ProjectExplorer.BuildConfiguration.BuildDirectory">D:\qt6\untitled1\build\Desktop_Qt_6_5_3_MinGW_64_bit-Release</value>
+    <value type="QString" key="ProjectExplorer.BuildConfiguration.BuildDirectory.shadowDir">D:/qt6/untitled1/build/Desktop_Qt_6_5_3_MinGW_64_bit-Release</value>
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.0">
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.0">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">QtProjectManager.QMakeBuildStep</value>
+      <value type="bool" key="QtProjectManager.QMakeBuildStep.QMakeForced">false</value>
+      <valuelist type="QVariantList" key="QtProjectManager.QMakeBuildStep.SelectedAbis"/>
+     </valuemap>
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.1">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.MakeStep</value>
+     </valuemap>
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">2</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">æ„å»º</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ„å»º</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Build</value>
+    </valuemap>
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.1">
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.0">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.MakeStep</value>
+      <value type="QString" key="Qt4ProjectManager.MakeStep.MakeArguments">clean</value>
+     </valuemap>
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">1</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">æ¸…é™¤</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ¸…é™¤</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Clean</value>
+    </valuemap>
+    <value type="int" key="ProjectExplorer.BuildConfiguration.BuildStepListCount">2</value>
+    <value type="bool" key="ProjectExplorer.BuildConfiguration.ClearSystemEnvironment">false</value>
+    <valuelist type="QVariantList" key="ProjectExplorer.BuildConfiguration.CustomParsers"/>
+    <value type="bool" key="ProjectExplorer.BuildConfiguration.ParseStandardOutput">false</value>
+    <valuelist type="QVariantList" key="ProjectExplorer.BuildConfiguration.UserEnvironmentChanges"/>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">Release</value>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.Qt4BuildConfiguration</value>
+    <value type="int" key="Qt4ProjectManager.Qt4BuildConfiguration.BuildConfiguration">0</value>
+    <value type="int" key="QtQuickCompiler">0</value>
+   </valuemap>
+   <valuemap type="QVariantMap" key="ProjectExplorer.Target.BuildConfiguration.2">
+    <value type="int" key="EnableQmlDebugging">0</value>
+    <value type="QString" key="ProjectExplorer.BuildConfiguration.BuildDirectory">D:\qt6\untitled1\build\Desktop_Qt_6_5_3_MinGW_64_bit-Profile</value>
+    <value type="QString" key="ProjectExplorer.BuildConfiguration.BuildDirectory.shadowDir">D:/qt6/untitled1/build/Desktop_Qt_6_5_3_MinGW_64_bit-Profile</value>
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.0">
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.0">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">QtProjectManager.QMakeBuildStep</value>
+      <value type="bool" key="QtProjectManager.QMakeBuildStep.QMakeForced">false</value>
+      <valuelist type="QVariantList" key="QtProjectManager.QMakeBuildStep.SelectedAbis"/>
+     </valuemap>
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.1">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.MakeStep</value>
+     </valuemap>
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">2</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">æ„å»º</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ„å»º</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Build</value>
+    </valuemap>
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.1">
+     <valuemap type="QVariantMap" key="ProjectExplorer.BuildStepList.Step.0">
+      <value type="bool" key="ProjectExplorer.BuildStep.Enabled">true</value>
+      <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.MakeStep</value>
+      <value type="QString" key="Qt4ProjectManager.MakeStep.MakeArguments">clean</value>
+     </valuemap>
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">1</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">æ¸…é™¤</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">æ¸…é™¤</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Clean</value>
+    </valuemap>
+    <value type="int" key="ProjectExplorer.BuildConfiguration.BuildStepListCount">2</value>
+    <value type="bool" key="ProjectExplorer.BuildConfiguration.ClearSystemEnvironment">false</value>
+    <valuelist type="QVariantList" key="ProjectExplorer.BuildConfiguration.CustomParsers"/>
+    <value type="bool" key="ProjectExplorer.BuildConfiguration.ParseStandardOutput">false</value>
+    <valuelist type="QVariantList" key="ProjectExplorer.BuildConfiguration.UserEnvironmentChanges"/>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">Profile</value>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.Qt4BuildConfiguration</value>
+    <value type="int" key="Qt4ProjectManager.Qt4BuildConfiguration.BuildConfiguration">0</value>
+    <value type="int" key="QtQuickCompiler">0</value>
+    <value type="int" key="SeparateDebugInfo">0</value>
+   </valuemap>
+   <value type="qlonglong" key="ProjectExplorer.Target.BuildConfigurationCount">3</value>
+   <valuemap type="QVariantMap" key="ProjectExplorer.Target.DeployConfiguration.0">
+    <valuemap type="QVariantMap" key="ProjectExplorer.BuildConfiguration.BuildStepList.0">
+     <value type="qlonglong" key="ProjectExplorer.BuildStepList.StepsCount">0</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DefaultDisplayName">éƒ¨ç½²</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName">éƒ¨ç½²</value>
+     <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.BuildSteps.Deploy</value>
+    </valuemap>
+    <value type="int" key="ProjectExplorer.BuildConfiguration.BuildStepListCount">1</value>
+    <valuemap type="QVariantMap" key="ProjectExplorer.DeployConfiguration.CustomData"/>
+    <value type="bool" key="ProjectExplorer.DeployConfiguration.CustomDataEnabled">false</value>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">ProjectExplorer.DefaultDeployConfiguration</value>
+   </valuemap>
+   <value type="qlonglong" key="ProjectExplorer.Target.DeployConfigurationCount">1</value>
+   <valuemap type="QVariantMap" key="ProjectExplorer.Target.RunConfiguration.0">
+    <value type="bool" key="Analyzer.Perf.Settings.UseGlobalSettings">true</value>
+    <value type="bool" key="Analyzer.QmlProfiler.Settings.UseGlobalSettings">true</value>
+    <value type="int" key="Analyzer.Valgrind.Callgrind.CostFormat">0</value>
+    <value type="bool" key="Analyzer.Valgrind.Settings.UseGlobalSettings">true</value>
+    <valuelist type="QVariantList" key="CustomOutputParsers"/>
+    <value type="int" key="PE.EnvironmentAspect.Base">2</value>
+    <valuelist type="QVariantList" key="PE.EnvironmentAspect.Changes"/>
+    <value type="bool" key="PE.EnvironmentAspect.PrintOnRun">false</value>
+    <value type="QString" key="PerfRecordArgsId">-e cpu-cycles --call-graph &quot;dwarf,4096&quot; -F 250</value>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.DisplayName"></value>
+    <value type="QString" key="ProjectExplorer.ProjectConfiguration.Id">Qt4ProjectManager.Qt4RunConfiguration:D:/qt6/untitled1/untitled1.pro</value>
+    <value type="QString" key="ProjectExplorer.RunConfiguration.BuildKey">D:/qt6/untitled1/untitled1.pro</value>
+    <value type="bool" key="ProjectExplorer.RunConfiguration.Customized">false</value>
+    <value type="bool" key="RunConfiguration.UseCppDebuggerAuto">true</value>
+    <value type="bool" key="RunConfiguration.UseLibrarySearchPath">true</value>
+    <value type="bool" key="RunConfiguration.UseQmlDebuggerAuto">true</value>
+   </valuemap>
+   <value type="qlonglong" key="ProjectExplorer.Target.RunConfigurationCount">1</value>
+  </valuemap>
+ </data>
+ <data>
+  <variable>ProjectExplorer.Project.TargetCount</variable>
+  <value type="qlonglong">4</value>
+ </data>
+ <data>
+  <variable>ProjectExplorer.Project.Updater.FileVersion</variable>
+  <value type="int">22</value>
+ </data>
+ <data>
+  <variable>Version</variable>
+  <value type="int">22</value>
+ </data>
+</qtcreator>
